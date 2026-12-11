@@ -1,0 +1,7 @@
+﻿services:
+  task-manager:
+    build: .
+    container_name: task-manager-api
+    ports:
+      - "8000:8000"
+    restart: unless-stopped
